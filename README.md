@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=15chuu&color=D5D5D5&label=losers" alt="Centered Image">
+  <img src="https://komarev.com/ghpvc/?username=15chuu&color=EA4D07&label=losers" alt="Centered Image">
 </div>
 
 <div id="text" align="center">
 
-<img src="https://file.garden/aPtfN09PkXWKuLJT/99a8b89729a4f7f07c1d54882419ef41.jpg" width="318" alt="Description">
+<img src="https://file.garden/aPtfN09PkXWKuLJT/image.png" width="318" alt="Description">
 
 <p align="center">
   
