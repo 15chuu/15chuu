@@ -1,7 +1,7 @@
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=15chuu&color=D3D3D3&label=losers" alt="Centered Image">
 </div>
-
+ㅤ
 </div>
 
 <div id="text" align="center">
